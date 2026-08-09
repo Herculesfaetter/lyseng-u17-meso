@@ -201,7 +201,7 @@
   <main>
     <section id="home" class="screen active">
       <div class="hero">
-        <div class="eyebrow">Uge 35 · U19</div>
+        <div class="eyebrow">Uge 33 · U17</div>
         <h2>God aften, Amar</h2>
         <p>Her er ugens fokus, næste handlinger og status på trænerarbejdet.</p>
       </div>
@@ -209,11 +209,11 @@
       <div class="grid2">
         <div class="card">
           <div class="eyebrow">Primær fase</div>
-          <div class="metric" style="font-size:18px">Opbygningsspil</div>
+          <div class="metric" style="font-size:18px">Forsvarsspil i balance</div>
         </div>
         <div class="card">
           <div class="eyebrow">Sekundær fase</div>
-          <div class="metric" style="font-size:18px">Genobring</div>
+          <div class="metric" style="font-size:18px">Positionsspil</div>
         </div>
       </div>
 
@@ -240,54 +240,65 @@
     </section>
 
     <section id="week" class="screen">
-      <div class="section-title"><h2>Ugeplan</h2><span>Uge 35</span></div>
+      <div class="section-title"><h2>Ugeplan</h2><span>Uge 33</span></div>
       <div class="tabs">
-        <button class="tab">Uge 33</button><button class="tab">Uge 34</button>
-        <button class="tab active">Uge 35</button><button class="tab">Uge 36</button>
+        <button class="tab active">Uge 33</button><button class="tab">Uge 34</button>
+        <button class="tab">Uge 35</button><button class="tab">Uge 36</button>
       </div>
 
       <div class="card">
-        <div class="field"><label>Primær fase</label><select><option>Opbygningsspil</option><option>Afslutningsspil</option></select></div>
-        <div class="field"><label>Sekundær fase</label><select><option>Genobringsspil</option><option>Positionsspil</option></select></div>
+        <div class="field">
+          <label>Primær fase</label>
+          <select id="primaryPhase">
+            <option selected>Forsvarsspil i balance</option>
+            <option>Positionsspil</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Sekundær fase</label>
+          <select id="secondaryPhase">
+            <option>Forsvarsspil i balance</option>
+            <option selected>Positionsspil</option>
+          </select>
+        </div>
       </div>
 
       <div class="card">
         <h3>Principper</h3>
-        <div class="chips">
-          <button class="chip selected">OS1 · Find retvendt højere</button>
-          <button class="chip selected">OS3 · Overtal omkring boldholder</button>
-          <button class="chip">OS4 · Spil gennem kæder</button>
-        </div>
+        <p style="margin-bottom:10px">Vælg blandt principperne fra de to valgte faser.</p>
+        <div id="principleChips" class="chips"></div>
       </div>
 
       <div class="card">
         <h3>Færdigheder</h3>
-        <div class="chips">
-          <button class="chip selected">Pasning gennem kæder</button>
-          <button class="chip selected">Spil fremad</button>
-          <button class="chip selected">Bevægelse efter pasning</button>
-          <button class="chip selected">Orientering før modtagelse</button>
-        </div>
+        <p style="margin-bottom:10px">Kun U17-relevante funktionelle færdigheder fra de valgte faser vises.</p>
+        <div id="skillChips" class="chips"></div>
       </div>
 
       <div class="card">
-        <div class="field"><label>Målsætning</label><textarea>Vi vil spille os frem gennem kæderne og skabe overtal centralt.</textarea></div>
-        <div class="field"><label>Succeskriterium</label><textarea>Vi lykkes med at spille os forbi første pres i mindst 70 % af vores angreb.</textarea></div>
+        <div class="field">
+          <label>Spilsituation</label>
+          <textarea id="gameSituation" placeholder="Beskriv den konkrete spilsituation, der skal trænes – fx forsvarsspil i siderum eller 8’er og kant skaber overtal i halvrum/siderum."></textarea>
+        </div>
+        <div class="field">
+          <label>Rollefordeling af trænere</label>
+          <textarea id="coachRoles" placeholder="Fx: Cheftræner styrer hovedøvelse · Assistent 1 coacher bagkæde · Assistent 2 observerer sekundær fase og giver feedback."></textarea>
+        </div>
         <button class="btn save">Gem ugeplan</button>
       </div>
     </section>
 
     <section id="training" class="screen">
-      <div class="section-title"><h2>Træninger</h2><span>Uge 35</span></div>
+      <div class="section-title"><h2>Træninger</h2><span>Uge 33</span></div>
       <div class="card">
-        <div class="row"><div><strong>Træning 1</strong><small>Mandag · Opbygningsspil</small></div><span class="status ok">Afholdt</span></div>
+        <div class="row"><div><strong>Træning 1</strong><small>Mandag · Forsvarsspil i balance</small></div><span class="status ok">Afholdt</span></div>
         <div class="grid2" style="margin-top:12px">
           <button class="btn secondary open-xps">Åbn i XPS</button>
           <button class="btn" data-go="evaluation">Evaluér</button>
         </div>
       </div>
       <div class="card">
-        <div class="row"><div><strong>Træning 2</strong><small>Onsdag · Genobringsspil</small></div><span class="status warn">Mangler</span></div>
+        <div class="row"><div><strong>Træning 2</strong><small>Onsdag · Positionsspil</small></div><span class="status warn">Mangler</span></div>
         <button class="btn" style="margin-top:12px">Planlæg træning</button>
       </div>
       <div class="card">
@@ -300,7 +311,7 @@
       <div class="section-title"><h2>Øvelsesbank</h2><span>42 øvelser</span></div>
       <div class="field"><input placeholder="Søg efter øvelse..." /></div>
       <div class="chips" style="margin-bottom:14px">
-        <button class="chip selected">Opbygningsspil</button><button class="chip">U19</button><button class="chip">18 spillere</button>
+        <button class="chip selected">Forsvarsspil i balance</button><button class="chip">U17</button><button class="chip">18 spillere</button>
       </div>
       <div class="exercise"><div class="pitch"></div><div><h3>Pas gennem kæder</h3><p>8v6 · OS1 · Progression gennem centrale rum.</p></div></div>
       <div class="exercise"><div class="pitch"></div><div><h3>Overtal centralt</h3><p>7v5 · OS3 · Skab +1 omkring boldholder.</p></div></div>
@@ -308,11 +319,11 @@
     </section>
 
     <section id="players" class="screen">
-      <div class="section-title"><h2>Spillere</h2><span>U19 · 23 spillere</span></div>
+      <div class="section-title"><h2>Spillere</h2><span>U17 · spillere</span></div>
       <div class="card">
         <div class="profile">
           <div class="avatar">MN</div>
-          <div><strong>Magnus Nielsen</strong><small style="display:block;color:var(--muted);margin-top:4px">Central midtbane · U19</small></div>
+          <div><strong>Magnus Nielsen</strong><small style="display:block;color:var(--muted);margin-top:4px">Central midtbane · U17</small></div>
         </div>
         <div class="section-title" style="margin-top:18px"><h2 style="font-size:15px">Udviklingsfokus</h2></div>
         <div class="chips"><span class="chip selected">Spil fremad</span><span class="chip selected">Førsteberøring</span></div>
@@ -370,7 +381,85 @@
   navButtons.forEach(btn => btn.addEventListener('click', () => showScreen(btn.dataset.target)));
   document.querySelectorAll('[data-go]').forEach(btn => btn.addEventListener('click', () => showScreen(btn.dataset.go)));
 
-  document.querySelectorAll('.chip').forEach(chip => chip.addEventListener('click', () => chip.classList.toggle('selected')));
+  const phaseData = {
+    "Forsvarsspil i balance": {
+      principles: [
+        ["FB#1", "Foran & udenom"],
+        ["FB#2", "Skub frem"],
+        ["FB#3", "Zone + mand-mand i feltet"],
+        ["FB#4", "Bold & medspiller"],
+        ["FB#5", "Numerisk ligetal"]
+      ],
+      skills: [
+        ["FB#6", "1v1/2v2 retvendt i siderum"],
+        ["FB#7", "1v1 fejlvendt"],
+        ["FB#8", "Bandespil"],
+        ["FB#9", "1v1 i feltet"],
+        ["FB#10", "Clearinger"]
+      ]
+    },
+    "Positionsspil": {
+      principles: [
+        ["PO#1", "Siderum skal være udfyldt"],
+        ["PO#2", "Tru dybt"],
+        ["PO#3", "5 spillere på sidste linje"],
+        ["PO#4", "Numerisk overtal via en spiller i mellemrummet"],
+        ["PO#5", "Tiltræk pres og vend"]
+      ],
+      skills: [
+        ["PO#7", "Sidevendt/fejlvendt (1v1)"],
+        ["PO#6", "Spil og løb"],
+        ["PO#8", "Angrib linjen"],
+        ["PO#9", "Nedtagning på høj bold"],
+        ["PO#10", "Modtagning 3"],
+        ["PO#11", "Diagonal bold"],
+        ["PO#12", "3v2 + 2v1"]
+      ]
+    }
+  };
+
+  const primaryPhase = document.getElementById('primaryPhase');
+  const secondaryPhase = document.getElementById('secondaryPhase');
+  const principleChips = document.getElementById('principleChips');
+  const skillChips = document.getElementById('skillChips');
+
+  function makeChip(code, label, type){
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'chip';
+    b.dataset.code = code;
+    b.dataset.type = type;
+    b.textContent = `${code} · ${label}`;
+    b.addEventListener('click', () => b.classList.toggle('selected'));
+    return b;
+  }
+
+  function renderPhaseChoices(){
+    const selectedPrinciples = new Set([...principleChips.querySelectorAll('.selected')].map(x => x.dataset.code));
+    const selectedSkills = new Set([...skillChips.querySelectorAll('.selected')].map(x => x.dataset.code));
+    const phases = [...new Set([primaryPhase.value, secondaryPhase.value])];
+
+    principleChips.innerHTML = '';
+    skillChips.innerHTML = '';
+
+    phases.forEach(phase => {
+      phaseData[phase].principles.forEach(([code,label]) => {
+        const chip = makeChip(code,label,'principle');
+        if(selectedPrinciples.has(code)) chip.classList.add('selected');
+        principleChips.appendChild(chip);
+      });
+      phaseData[phase].skills.forEach(([code,label]) => {
+        const chip = makeChip(code,label,'skill');
+        if(selectedSkills.has(code)) chip.classList.add('selected');
+        skillChips.appendChild(chip);
+      });
+    });
+  }
+
+  primaryPhase.addEventListener('change', renderPhaseChoices);
+  secondaryPhase.addEventListener('change', renderPhaseChoices);
+  renderPhaseChoices();
+
   document.querySelectorAll('.tab').forEach(tab => tab.addEventListener('click', () => {
     tab.parentElement.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
     tab.classList.add('active');
